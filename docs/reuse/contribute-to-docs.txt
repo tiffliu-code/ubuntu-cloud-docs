@@ -158,7 +158,7 @@ End: How to contribute (continued)
 
 Start: Maintain content
 
-Maintaining Content
+Maintaining content
 -------------------
 
 PR review
